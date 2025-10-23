@@ -1,0 +1,7 @@
+# Mark Dart files as Dart
+lib/* linguist-language=Dart
+bin/* linguist-language=Dart
+test/* linguist-language=Dart
+
+# Ignore native files for language stats
+android/* linguist-vendored
